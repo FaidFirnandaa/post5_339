@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">post5_339</string>
+    <string name="tambah_post">Tambah Post</string>
+    <string name="edit_post">Edit Post</string>
+    <string name="username_hint">Username</string>
+    <string name="caption_hint">Caption</string>
+    <string name="change_image">Ubah Gambar</string>
+    <string name="save">Simpan</string>
+    <string name="preview_image_description">Preview Gambar</string>
+    <string name="name_hint">Masukkan nama kamu...</string>
+    <string name="caption_add_hint">Tulis caption di sini...</string>
+    <string name="upload">Upload</string>
+    <string name="fill_all_fields">Isi semua field!</string>
+</resources>
